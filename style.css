@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #0b0f2a;
+    color: white;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.star {
+    background-color: #ff9800;
+}
+
+.planet {
+    background-color: #4caf50;
+}
+
+.galaxy {
+    background-color: #3f51b5;
+}
